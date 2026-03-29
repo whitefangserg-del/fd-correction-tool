@@ -373,11 +373,11 @@ namespace FdCorrectionTool
                 }
                 fptr.operatorLogin();
             }
-            if (AppSettings.OverideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
+            if (AppSettings.OverrideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
             {
                 fptr.setParam(FTAG_RETAIL_PLACE_ADRRESS, doc.RetailAddress);
             }
-            if (AppSettings.OverideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
+            if (AppSettings.OverrideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
             {
                 fptr.setParam(FTAG_RETAIL_PLACE, doc.RetailPlace);
             }

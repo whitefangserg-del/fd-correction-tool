@@ -186,7 +186,7 @@ namespace FdCorrectionTool
 
         // Retail address/place override
         private static bool _overideRetailAddress = false;
-        public static bool OverideRetailAddress
+        public static bool OverrideRetailAddress
         {
             get => _overideRetailAddress;
             set => _overideRetailAddress = value;
@@ -195,7 +195,7 @@ namespace FdCorrectionTool
         public static string RetailAddress { get => _retailAddress; set => _retailAddress = value; }
 
         private static bool _overideRetailPlace = false;
-        public static bool OverideRetailPlace
+        public static bool OverrideRetailPlace
         {
             get => _overideRetailPlace;
             set => _overideRetailPlace = value;

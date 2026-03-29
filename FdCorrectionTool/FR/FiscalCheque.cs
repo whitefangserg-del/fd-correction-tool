@@ -931,11 +931,11 @@ namespace FdCorrectionTool
             {
                 s.AppendLine(ToString(NONE));
                 s.AppendLine("\tСНО:" + TaxSystem[Sno]);
-                if (AppSettings.OverideRetailAddress && !string.IsNullOrEmpty(_retailAddress))
+                if (AppSettings.OverrideRetailAddress && !string.IsNullOrEmpty(_retailAddress))
                 {
                     s.AppendLine("Адрес расчетов: " + _retailAddress);
                 }
-                if (AppSettings.OverideRetailPlace)
+                if (AppSettings.OverrideRetailPlace)
                 {
                     s.AppendLine("Место расчетов: " + _retailPlace);
                 }
@@ -1004,11 +1004,11 @@ namespace FdCorrectionTool
                     s.Append("Чек коррекции ");
                 s.Append(FiscalOperationType[CalculationSign]);
                 s.AppendLine("\t\tСНО: " + TaxSystem[Sno]);
-                if (AppSettings.OverideRetailAddress && !string.IsNullOrEmpty(_retailAddress))
+                if (AppSettings.OverrideRetailAddress && !string.IsNullOrEmpty(_retailAddress))
                 {
                     s.AppendLine("Адрес расчетов: " + _retailAddress);
                 }
-                if (AppSettings.OverideRetailPlace && !string.IsNullOrEmpty(_retailPlace))
+                if (AppSettings.OverrideRetailPlace && !string.IsNullOrEmpty(_retailPlace))
                 {
                     s.AppendLine("Место расчетов: " + _retailPlace);
                 }

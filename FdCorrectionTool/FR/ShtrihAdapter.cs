@@ -647,7 +647,7 @@ namespace FdCorrectionTool
                 //if(AppSettings.shtrihChequeMethod == AppSettings.ShtrihPerformChequeMethods.Buffereing)Driver.EndDocument();
                 return false;
             }
-            if (AppSettings.OverideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
+            if (AppSettings.OverrideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
             {
                 LogHandle.ol("Перезапись адреса места установки " + doc.RetailAddress);
                 Driver.TagNumber = FTAG_RETAIL_PLACE_ADRRESS;
@@ -655,7 +655,7 @@ namespace FdCorrectionTool
                 Driver.TagValueStr = doc.RetailAddress;
                 Driver.FNSendTag();
             }
-            if (AppSettings.OverideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
+            if (AppSettings.OverrideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
             {
                 LogHandle.ol("Перезапись места установки " + doc.RetailPlace);
                 Driver.TagNumber = FTAG_RETAIL_PLACE;
@@ -1337,7 +1337,7 @@ namespace FdCorrectionTool
                     LogHandle.ol(Driver.FNSendSTLVTag().ToString());
                 }
             }
-            if (AppSettings.OverideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
+            if (AppSettings.OverrideRetailAddress && !string.IsNullOrEmpty(doc.RetailAddress))
             {
                 LogHandle.ol("Перезапись адреса места установки " + doc.RetailAddress);
                 Driver.TagNumber = FTAG_RETAIL_PLACE_ADRRESS;
@@ -1345,7 +1345,7 @@ namespace FdCorrectionTool
                 Driver.TagValueStr = doc.RetailAddress;
                 Driver.FNSendTag();
             }
-            if (AppSettings.OverideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
+            if (AppSettings.OverrideRetailPlace && !string.IsNullOrEmpty(doc.RetailPlace))
             {
                 LogHandle.ol("Перезапись места установки " + doc.RetailPlace);
                 Driver.TagNumber = FTAG_RETAIL_PLACE;

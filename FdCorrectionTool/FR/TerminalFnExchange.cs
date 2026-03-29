@@ -257,7 +257,7 @@ namespace FdCorrectionTool
 
 
         public const string NO_FD_RULE_SET = "Отсутствуют правила формирования ФД.";
-        string BAD_DATA_INTEGRITY = "Нарушена целостьность данных.";
+        string BAD_DATA_INTEGRITY = "Нарушена целостность данных.";
         private static long _idRequest;         // идентификатор uart-сообщения
         private bool _deviceAvailable = false;
         private List<byte[]> _buffer_level_0 = new List<byte[]>();      // буфер для объединения разорванных ответов ФН
@@ -2967,7 +2967,7 @@ namespace FdCorrectionTool
                 RezultMsg("Соединение установлено");
             else if(_stageOfUsage == 7 || _stageOfUsage == 15)
             {
-                RezultMsg("ФН зарыт, возможно только чтение ФД");
+                RezultMsg("ФН закрыт, возможно только чтение ФД");
             }
             else
             {

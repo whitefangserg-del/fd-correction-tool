@@ -22,8 +22,8 @@ namespace FdCorrectionTool
             nudSysAdminPassword.Value = AppSettings.SysAdminPassword;
             chkAtolAbility.Checked = AppSettings.AtolAbility;
             chkUsingCustomSno.Checked = AppSettings.UsingCustomSno;
-            chkOverrideRetailAddress.Checked = AppSettings.OverideRetailAddress;
-            chkOverrideRetailPlace.Checked = AppSettings.OverideRetailPlace;
+            chkOverrideRetailAddress.Checked = AppSettings.OverrideRetailAddress;
+            chkOverrideRetailPlace.Checked = AppSettings.OverrideRetailPlace;
         }
 
         private void btnOk_Click(object sender, EventArgs e)
@@ -36,8 +36,8 @@ namespace FdCorrectionTool
             AppSettings.SysAdminPassword = (int)nudSysAdminPassword.Value;
             AppSettings.AtolAbility = chkAtolAbility.Checked;
             AppSettings.UsingCustomSno = chkUsingCustomSno.Checked;
-            AppSettings.OverideRetailAddress = chkOverrideRetailAddress.Checked;
-            AppSettings.OverideRetailPlace = chkOverrideRetailPlace.Checked;
+            AppSettings.OverrideRetailAddress = chkOverrideRetailAddress.Checked;
+            AppSettings.OverrideRetailPlace = chkOverrideRetailPlace.Checked;
             AppSettings.SaveSettings();
             DialogResult = DialogResult.OK;
             Close();
