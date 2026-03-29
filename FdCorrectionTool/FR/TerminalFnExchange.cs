@@ -1090,7 +1090,7 @@ namespace FdCorrectionTool
                         else
                         {
                             LogHandle.Olta("При обмене с ФН произошла ошибка, выводим накопленные данные"
-                                +Environment.NewLine + _buffer_level_1 == null ? "Empty":BitConverter.ToString(_buffer_level_1.ToArray()));
+                                +Environment.NewLine + (_buffer_level_1 == null ? "Empty" : BitConverter.ToString(_buffer_level_1.ToArray())));
                         }
                         if(clearRawData)
                             _buffer_level_1 = null;

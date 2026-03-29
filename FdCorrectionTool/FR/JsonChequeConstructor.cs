@@ -21,7 +21,11 @@ namespace FdCorrectionTool
             if(File.Exists(path))
             {
                 string fileContent = string.Empty;
-                using (StreamReader sr = new StreamReader(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, path), Encoding.UTF8))
+                string safePath = Path.GetFullPath(path);
+                string baseDir = Path.GetFullPath(AppDomain.CurrentDomain.BaseDirectory);
+                if (!safePath.StartsWith(baseDir, StringComparison.OrdinalIgnoreCase))
+                    safePath = Path.Combine(baseDir, Path.GetFileName(path));
+                using (StreamReader sr = new StreamReader(safePath, Encoding.UTF8))
                 {
                     fileContent = sr.ReadToEnd();
                 }
