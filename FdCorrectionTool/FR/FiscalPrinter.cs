@@ -546,7 +546,8 @@ namespace FdCorrectionTool
             return urlitso;
         }
 
-        static char decimal_separator = 1.1.ToString().IndexOf(',') == -1 ? '.' : ',';
+        // Use current culture's decimal separator for locale-aware number parsing
+        static char decimal_separator = System.Globalization.CultureInfo.CurrentCulture.NumberFormat.NumberDecimalSeparator[0];
         public static string ReplaceBadDecimalSeparatorPoint(string s)
         {
             if (decimal_separator == '.' && s.IndexOf(',') != -1)

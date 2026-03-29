@@ -359,8 +359,8 @@ namespace FdCorrectionTool
                 return DateTime.Now;
             }
         }
-        //DateTime dtFrom = DateTime.MinValue;
-        private DateTime _minAvailableTimeFd = new DateTime(2024,01,01);
+        // Earliest acceptable FD document date (FN activation floor per regulatory requirement)
+        private DateTime _minAvailableTimeFd = new DateTime(2024, 01, 01);
         bool _dtErrorSet = false;
 
         int _timeSource = 0;

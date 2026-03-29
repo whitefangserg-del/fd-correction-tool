@@ -10,7 +10,19 @@ namespace FdCorrectionTool
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            AppDatabase.Initialize();
+            try
+            {
+                AppDatabase.Initialize();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Ошибка инициализации базы данных:\n{ex.Message}",
+                    "FD Correction Tool",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+                return;
+            }
             Application.Run(new MainForm());
         }
     }
