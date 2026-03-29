@@ -7,8 +7,8 @@ namespace FdCorrectionTool
     public static class AppDatabase
     {
         private static string _dbPath = Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-            "FdCorrectionTool", "app.db");
+            Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+            "FdCorrectionTool", "jobs.db");
 
         public static string ConnectionString =>
             new SqliteConnectionStringBuilder { DataSource = _dbPath }.ToString();

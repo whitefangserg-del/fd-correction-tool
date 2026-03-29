@@ -399,7 +399,10 @@ namespace FdCorrectionTool
                                                                 dt = jt.First.Value<DateTime>();
                 }
                 catch { }
-                if(dt.Year > 2017)
+                // MIN_VALID_FISCAL_YEAR: Russian mandatory FFD 1.05 enforcement began in 2018.
+                // Dates before this threshold are treated as string values rather than DateTime.
+                const int MIN_VALID_FISCAL_YEAR = 2017;
+                if(dt.Year > MIN_VALID_FISCAL_YEAR)
                     tag = new FTag(tagNumber, dt, false);
                 else
                 {
